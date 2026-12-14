@@ -1,0 +1,9 @@
+business_category,cost_multiplier,conversion_multiplier,Meta Ads (Facebook and Instagram),Google Ads,YouTube Ads,Influencer Marketing,Newspaper Advertising,Outdoor Advertising (Banners and Hoardings),Marketing Agencies
+Restaurants and Cafes,0.75,1.20,35,15,10,25,2,5,8
+Real Estate,1.60,0.55,12,18,3,4,20,30,13
+Hotels and Resorts,1.10,1.10,20,18,12,15,5,10,20
+Clothing and Fashion,0.85,1.20,25,8,12,35,2,5,13
+Education and EdTech,1.20,0.85,20,25,10,8,5,7,25
+Healthcare and Clinics,1.30,0.90,15,25,5,5,15,10,25
+SaaS and Technology,1.50,0.70,15,30,15,5,0,0,35
+Tourism and Travel,1.00,1.00,20,15,15,20,5,10,15

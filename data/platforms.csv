@@ -1,0 +1,8 @@
+platform,base_cost,cost_label,response_label,cr_medium_pct
+Meta Ads (Facebook and Instagram),12,Cost per click,clicks,2.0
+Google Ads,25,Cost per click,clicks,4.0
+YouTube Ads,8,Cost per click,clicks,0.8
+Influencer Marketing,15,Effective cost per tracked response,tracked responses,2.5
+Newspaper Advertising,20,Cost per enquiry,enquiries,2.0
+Outdoor Advertising (Banners and Hoardings),25,Cost per enquiry,enquiries,1.5
+Marketing Agencies,30,Cost per qualified lead,qualified leads,3.0
